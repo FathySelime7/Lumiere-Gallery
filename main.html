@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lumière | Creative Gallery</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                LUMIÈRE<span>.</span>
+            </a>
+
+            <button class="theme-toggle" id="themeToggle"
+                aria-label="Switch theme">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </nav>
+
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="container text-center">
+
+            <span class="hero-label">
+                <span></span> CREATIVE PHOTOGRAPHY
+            </span>
+
+            <h1>
+                Capturing <span>Moments</span>,<br>
+                Creating Memories.
+            </h1>
+
+            <p>
+                A collection of beautiful moments and stories
+                captured through the lens.
+            </p>
+
+            <a href="#gallery" class="explore-btn">
+                Explore Gallery
+                <i class="fas fa-arrow-down"></i>
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- Gallery -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">MY COLLECTION</span>
+                    <h2>Selected <span>Works</span></h2>
+                </div>
+
+                <span class="works-count">
+                    06 PHOTOGRAPHS
+                </span>
+            </div>
+
+
+            <div class="row g-4" id="container">
+
+                <!-- Image 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="item">
+                        <img src="images/work-1.jpg"
+                            alt="Photography work 1">
+
+                        <div class="item-caption">
+                            <span>PHOTOGRAPHY / 01</span>
+                            <h4>Urban Stories</h4>
+                            <p>Beautiful moments in the city.</p>
+                        </div>
+
+                        <span class="image-number">01</span>
+                    </div>
+                </div>
+
+
+                <!-- Image 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="item">
+                        <img src="images/work-2.jpg"
+                            alt="Photography work 2">
+
+                        <div class="item-caption">
+                            <span>PHOTOGRAPHY / 02</span>
+                            <h4>Nature Escape</h4>
+                            <p>Finding beauty in nature.</p>
+                        </div>
+
+                        <span class="image-number">02</span>
+                    </div>
+                </div>
+
+
+                <!-- Image 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="item">
+                        <img src="images/work-3.jpg"
+                            alt="Photography work 3">
+
+                        <div class="item-caption">
+                            <span>PHOTOGRAPHY / 03</span>
+                            <h4>Golden Hour</h4>
+                            <p>Where light meets beauty.</p>
+                        </div>
+
+                        <span class="image-number">03</span>
+                    </div>
+                </div>
+
+
+                <!-- Image 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="item">
+                        <img src="images/work-4.jpg"
+                            alt="Photography work 4">
+
+                        <div class="item-caption">
+                            <span>PHOTOGRAPHY / 04</span>
+                            <h4>Silent Moments</h4>
+                            <p>Stories hidden in silence.</p>
+                        </div>
+
+                        <span class="image-number">04</span>
+                    </div>
+                </div>
+
+
+                <!-- Image 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="item">
+                        <img src="images/work-5.jpg"
+                            alt="Photography work 5">
+
+                        <div class="item-caption">
+                            <span>PHOTOGRAPHY / 05</span>
+                            <h4>Modern Life</h4>
+                            <p>Everyday life, extraordinary views.</p>
+                        </div>
+
+                        <span class="image-number">05</span>
+                    </div>
+                </div>
+
+
+                <!-- Image 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="item">
+                        <img src="images/work-6.jpg"
+                            alt="Photography work 6">
+
+                        <div class="item-caption">
+                            <span>PHOTOGRAPHY / 06</span>
+                            <h4>Beyond Limits</h4>
+                            <p>Discovering a different perspective.</p>
+                        </div>
+
+                        <span class="image-number">06</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Lightbox -->
+    <div class="light-container" id="lightbox">
+
+        <div class="lightbox-content">
+
+            <button class="lightbox-close" id="demo"
+                aria-label="Close gallery">
+                <i class="fas fa-xmark"></i>
+            </button>
+
+            <button class="lightbox-arrow prev"
+                id="btnPrev" aria-label="Previous image">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <img src="" alt="Selected photograph"
+                class="lightbox-image" id="lightboxImage">
+
+            <button class="lightbox-arrow next"
+                id="btnNext" aria-label="Next image">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <div class="lightbox-counter" id="imageCounter">
+                01 / 06
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>
+                Crafted with <span>♥</span> by Fat7y
+            </p>
+            <span>© 2026 LUMIÈRE GALLERY</span>
+        </div>
+    </footer>
+
+
+    <script src="js/index.js"></script>
+
+</body>
+</html>
